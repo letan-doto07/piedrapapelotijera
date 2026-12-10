@@ -21,7 +21,7 @@ g++ -std=c++11 src/main.cpp -o src/piedrapapelotijera.exe
 .\src\piedrapapelotijera.exe
 En Linux/macOS: g++ -std=c++11 src/main.cpp -o piedrapapelotijera && ./piedrapapelotijera. Es importante ejecutar desde la raíz porque el archivo se guarda en data/. Si el equipo no permite compilar se puede usar OnlineGDB.
 
-Estructura del repositorio
+```
 piedrapapelotijera/
 ├── .gitattributes
 ├── .gitignore
@@ -41,4 +41,4 @@ piedrapapelotijera/
     ├── jugada_consola.png
     ├── persistencia_reabrir.png
     └── archivo_disco.png
-Repositorios remotos (Dual-Push)
+```
