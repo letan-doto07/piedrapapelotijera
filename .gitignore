@@ -1,31 +1,7 @@
-
-# --- PYTHON (Archivos temporales) ---
-__pycache__/
-*.py[cod]
-*$py.class
-venv/
-.env
-
-# Archivos binarios de compilación en C++
-bin/
+# Ejecutables y compilados
 *.exe
 *.out
 *.o
-
-# --- VS CODE (Configuraciones de entorno) ---
+juego
+# Editor
 .vscode/
-.DS_Store
-
-# --- WINDOWS (Basura del sistema) ---
-Thumbs.db
-desktop.ini
-
-# --- EXCLUSIONES CRÍTICAS LPR ---
-# No subir archivos ejecutables ni pesados
-*.exe
-*.msi
-*.bin
-*.pdf_preview (temporales)
-
-# --- CARPETAS DE DATOS TEMPORALES ---
-/backend/__pycache__/
