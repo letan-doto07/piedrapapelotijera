@@ -1,12 +1,9 @@
-Profesores: York
-Descripción del Proyecto
-En esta actividad hicimos un minijuego de piedra papel o tijera
+MIT License
 
-Integrantes 
-Apellido, Nombre -León Melgarejo
-Requisitos e Instalación
-Tener instalado C++ y Git.
-Clonar el repositorio:
-git clone https://github.com/letan-doto07/piedrapapelotijera
-Instalar Flask desde la terminal de VSCode:
-pip install flask
+Copyright (c) 2026 [NOMBRE DE LA INSTITUCION] [NOMBRES DEL ESTUDIANTE Y/O LOS INTEGRANTES DEL GRUPO]
+
+Por la presente se concede permiso, sin cargo, a cualquier persona que obtenga una copia de este software y archivos de documentaci�n asociados (el "Software"), para utilizar el Software sin restricciones, incluyendo, sin limitaci�n, los derechos a usar, copiar, modificar, fusionar, publicar, distribuir, sublicenciar y/o vender copias del Software, sujeto a las siguientes condiciones:
+
+El aviso de copyright anterior y este aviso de permiso se incluir�n en todas las copias o partes sustanciales del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANT�A DE NING�N TIPO, EXPRESA O IMPL�CITA. EN NING�N CASO LOS AUTORES O TITULARES DEL COPYRIGHT SER�N RESPONSABLES POR NINGUNA RECLAMACI�N, DA�O U OTRA RESPONSABILIDAD DERIVADA DEL USO O MANEJO DE ESTE SOFTWARE
